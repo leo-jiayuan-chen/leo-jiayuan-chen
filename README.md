@@ -1,6 +1,6 @@
 # Leo Chen
 
-Software engineering student at UNSW Sydney, expected to graduate in 2028. I build small tools I use every day.
+Software engineering student at UNSW Sydney, expected to graduate in 2028. I build small tools for my own study, work and life.
 
 Looking for a software engineering internship in Sydney for the 2027/28 summer.
 
